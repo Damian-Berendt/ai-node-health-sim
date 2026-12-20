@@ -7,3 +7,9 @@ A lightweight Go microservice simulating an AI compute node health agent designe
 - `GET /healthz` — Kubernetes liveness probe (`200 OK` when healthy, `503 Service Unavailable` on fault)
 - `POST /inject-fault` — simulates a hardware fault to demonstrate Kubernetes self-healing
 
+
+## Tech Stack
+- **Language:** Go
+- **Containerization:** Docker
+- **Orchestration:** Kubernetes
+- **CI:** GitHub Actions
