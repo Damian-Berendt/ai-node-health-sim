@@ -1,2 +1,9 @@
 # ai-node-health-sim
-Lightweight Go health-monitoring agent simulating AI compute node telemetry and self-healing in Kubernetes.
+
+A lightweight Go microservice simulating an AI compute node health agent designed to run in Kubernetes.
+
+## Planned Endpoints
+- `GET /status` — returns simulated node telemetry (temperature, memory usage, health state) as JSON
+- `GET /healthz` — Kubernetes liveness probe (`200 OK` when healthy, `503 Service Unavailable` on fault)
+- `POST /inject-fault` — simulates a hardware fault to demonstrate Kubernetes self-healing
+
